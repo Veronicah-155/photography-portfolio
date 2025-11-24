@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nicah Shots | Photography Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#home" class="brand">
+        <img src="assets/logo.png" alt="Nicah Shots" />
+        <span class="brand-text">Your story, through my lens.</span>
+      </a>
+
+      <nav>
+        <ul id="navList">
+          <li><a href="#about" class="active">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div id="hamburger" onclick="toggleMenu()">☰</div>
+      </nav>
+    </header>
+
+    <section id="hero">
+      <div class="hero-text">
+        <h2>Capturing Moments, Creating Stories</h2>
+        <p>
+          Explore my world through the lens — portraits, nature, events, and
+          more.
+        </p>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <div class="image-wrapper">
+          <img src="assets/about.jpg" alt="Nicah Shots" />
+        </div>
+        <div class="text-wrapper">
+          <h2>👩‍💻 About Me</h2>
+          <p>
+            I’m <strong>Veronicah Njuguna</strong>, known as
+            <span class="text-pink-400 font-semibold">Nicah Shots</span>, a
+            passionate photographer dedicated to capturing emotions, colors, and
+            stories through creative composition.
+          </p>
+          <p>
+            I specialize in vibrant, natural-light photography, turning everyday
+            moments into timeless art. Whether it’s portraits, street
+            photography, or conceptual projects, I aim to show the world from a
+            fresh, heartfelt perspective.
+          </p>
+          <a href="#contact">Let’s Work Together</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <h2>My Work</h2>
+      <div id="photoGrid" class="photo-grid"></div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Let’s Work Together</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2025 Nicah Shots | All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
